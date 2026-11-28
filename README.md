@@ -1,50 +1,31 @@
 # Pablo Rico Cabello
 
-**Computer Science Student | AI & Machine Learning | Data Engineering**
+**Final-year Computer Science student · Machine Learning Engineering · MLOps · FinTech**
 
-I'm a final-year Computer Science student at the University of Castilla-La Mancha (UCLM), based in Madrid, Spain.
+I'm a final-year Computer Science student at the University of Castilla-La Mancha (UCLM), based in Madrid, Spain. I build machine learning systems end to end: temporal evaluation without leakage, models that hold up on unseen periods, and services that can be deployed and monitored.
 
-I'm interested in building practical solutions using **Machine Learning, Artificial Intelligence and Data Engineering**, with a particular interest in financial technology and real-world applications.
+### Featured projects
 
-### Technical Skills
+**[Elliptic ML Fraud Detection](https://github.com/Pabloricoc/elliptic-ml-fraud-detection)**: Bitcoin anti-money-laundering triage on the Elliptic transaction graph
+
+- Asks *what the information is worth, and when it is available*. It compares confirmation-time scoring with end-of-step batch triage under separate feature contracts.
+- Uses walk-forward validation on development steps and a **pre-registered, single-use test evaluation** with a holdout access ledger.
+- On the held-out steps, mean AP per step rose from **0.117 to 0.446**, and the 50-per-step review queue found **98 known illicit transactions instead of 5** (15× random review).
+- Serves both models through FastAPI and Docker, with SHAP explanations per queued transaction, Prometheus metrics, label-free drift monitoring and a measured load test.
+- Documents negative results honestly: a regime change after step 43 and a drift detector that did not flag it.
+
+**[Customer Churn Prediction](https://github.com/Pabloricoc/customer-churn-ml)**: end-to-end churn model with cross-validation, decision threshold optimisation, model interpretation and error analysis.
+
+### Technical skills
 
 - **Programming:** Python, SQL, Java, C
-- **Machine Learning:** scikit-learn, pandas, NumPy, classification, regression, model evaluation
-- **Data & Analytics:** Power BI, data preprocessing, exploratory data analysis
-- **Tools & Technologies:** Git, GitHub, Linux, AWS EC2, Spring Boot
+- **Machine learning:** scikit-learn, XGBoost, LightGBM, Optuna, SHAP, pandas, NumPy
+- **Evaluation:** temporal and walk-forward validation, leakage control, imbalanced metrics (AP, precision@K), bootstrap intervals
+- **MLOps and serving:** FastAPI, Docker, MLflow, Prometheus metrics, GitHub Actions CI
+- **Data and tools:** Git, Linux, Power BI, AWS EC2, Spring Boot
 
-### Featured Project
+### Interests
 
-**[Customer Churn Prediction](https://github.com/Pabloricoc/customer-churn-ml)**
+AI Engineering · Machine Learning Engineering · Financial crime detection · Risk analytics
 
-End-to-end machine learning project focused on predicting customer churn.
-
-- Data preprocessing and feature engineering
-- Model training and hyperparameter tuning
-- Cross-validation and classification metrics
-- Decision threshold optimization
-- Model interpretability and error analysis
-
-### Currently Exploring
-
-- Applied Machine Learning and Deep Learning
-- Financial crime detection and risk analytics
-- ML systems and deployment
-
-### Professional Interests
-
-AI Engineering · Machine Learning Engineering · Data Science · FinTech
-<!--
-**Pabloricoc/Pabloricoc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://www.linkedin.com/in/pablo-rico-cabello/)
