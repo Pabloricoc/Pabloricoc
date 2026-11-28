@@ -26,6 +26,6 @@ I'm a final-year Computer Science student at the University of Castilla-La Manch
 
 ### Interests
 
-AI Engineering · Machine Learning Engineering · Financial crime detection · Risk analytics
+AI Engineering · Machine Learning Engineering 
 
 📫 [LinkedIn](https://www.linkedin.com/in/pablo-rico-cabello/)
